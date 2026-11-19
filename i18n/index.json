@@ -1,0 +1,77 @@
+{
+  "format": 1,
+  "packs": {
+    "ar": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "766eb1247cc006a81b2b9111099788d457d30d3d7a52c1ae7204e3c1ab8bd6b5",
+        "bytes": 1753624
+      }
+    ],
+    "bn": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "3a02fd989c564ebb41143f409e89e40e281b42478a918c3e4a6ae1270ef46af6",
+        "bytes": 2172530
+      }
+    ],
+    "en": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "8119f70423e9f524371bcb0fe594e20ff0aae0962da7ef98806aed987a6e82cb",
+        "bytes": 1403067
+      }
+    ],
+    "fa": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "f6805c53a6f0c70ccc5a561521618a1c104c3f8ae99b6c8cc53c15c73a16972f",
+        "bytes": 1640842
+      }
+    ],
+    "id": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "60de4d3cc10bf05b1d5e7150276b7d4dfbf75fd285f1e80c0e47637f0dac873d",
+        "bytes": 1465587
+      }
+    ],
+    "ms": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "457e5cf499313c97cc291497af369ac79361b23bb00a838699b730f0b4763c00",
+        "bytes": 1394183
+      }
+    ],
+    "tr": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "161ab8c8e0bd51800b9743f20909eed400eb4b09f2583a3ec6d8968a7029c8a0",
+        "bytes": 1619800
+      }
+    ],
+    "ur": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "370dff1623ea97d512acae3a683da29123e5a391a0a69b19bf2df94224efe627",
+        "bytes": 1837670
+      }
+    ]
+  }
+}
