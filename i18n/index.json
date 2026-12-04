@@ -10,6 +10,15 @@
         "bytes": 1753624
       }
     ],
+    "az": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "5f6202cf23f652dca340a199295aef0b1625249548a8aa6e8266294513199398",
+        "bytes": 1448647
+      }
+    ],
     "bn": [
       {
         "v": 1,
@@ -46,6 +55,33 @@
         "bytes": 1465587
       }
     ],
+    "kk": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "090901d430795532bbc86fa2ef8f95a1a301d11f0cab303792e98f378cae09ca",
+        "bytes": 1677352
+      }
+    ],
+    "ku": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "aaf828b8e42d9cc949acc29cc5329de8d77f459513a91a8287de9e0cc26ece85",
+        "bytes": 1740791
+      }
+    ],
+    "ky": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "2fbd455d3257b6ce587efd2ae0a6e9d57c59624b909aa00f0d52e1a9a28ea7a8",
+        "bytes": 1725677
+      }
+    ],
     "ms": [
       {
         "v": 1,
@@ -53,6 +89,15 @@
         "minApp": 0,
         "sha256": "457e5cf499313c97cc291497af369ac79361b23bb00a838699b730f0b4763c00",
         "bytes": 1394183
+      }
+    ],
+    "ps": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "8f81176a40d7f68b82036f307d717d20050314282bb47adacbcae2e01c405e14",
+        "bytes": 1679333
       }
     ],
     "tr": [
@@ -71,6 +116,15 @@
         "minApp": 0,
         "sha256": "370dff1623ea97d512acae3a683da29123e5a391a0a69b19bf2df94224efe627",
         "bytes": 1837670
+      }
+    ],
+    "uz": [
+      {
+        "v": 1,
+        "format": 1,
+        "minApp": 0,
+        "sha256": "f2377fddcece93b13751fac06de39851152bb47e95dafafd645a7d12e7b99692",
+        "bytes": 1404841
       }
     ]
   }
